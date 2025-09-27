@@ -63,7 +63,7 @@ export default function ContactPage() {
                             <FaMapMarkerAlt className="text-white text-lg" />
                         </span>
                         <p className="text-gray-800">
-                            Business Central Towers – Al Sufouh – Al Sufouh 2 – Dubai
+                            Al Mankhool - Dubai - United Arab Emirates
                         </p>
                     </div>
 
